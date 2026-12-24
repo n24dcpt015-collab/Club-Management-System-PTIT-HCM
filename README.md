@@ -1,5 +1,3 @@
-# Club-Management-System-PTIT-HCM
-Club Management System PTIT HCM
 # Cổng Quản Lý Câu Lạc Bộ & Điểm Rèn Luyện — PTIT HCM
 
 Hệ thống quản lý Câu lạc bộ, Liên Chi đoàn, Sự kiện, Điểm danh QR và Đánh giá Điểm rèn luyện (theo **Mẫu 01-PL2** của Học viện Công nghệ Bưu chính Viễn thông – Cơ sở tại TP. HCM) cho **4 tác nhân**:
